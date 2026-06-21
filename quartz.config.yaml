@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: zh-CN
-  baseUrl: cvalab.top
+  baseUrl: stm32.cvalab.top
   ignorePatterns:
     - private
     - templates
